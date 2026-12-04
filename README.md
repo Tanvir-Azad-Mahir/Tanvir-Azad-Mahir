@@ -159,18 +159,17 @@ Prototype that detects gas leaks, fire-risk temperature spikes, and unauthorized
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Tanvir-Azad-Mahir&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanvir-Azad-Mahir&layout=compact&theme=tokyonight&langs_count=8" alt="Top languages" />
+<img src="https://img.shields.io/github/followers/Tanvir-Azad-Mahir?label=Followers&style=for-the-badge&color=2c5364" alt="Followers" />
+<img src="https://img.shields.io/badge/Public_Repos-28-2c5364?style=for-the-badge&logo=github" alt="28 public repos" />
+<img src="https://img.shields.io/badge/On_GitHub_since-Sep_2023-2c5364?style=for-the-badge" alt="On GitHub since Sep 2023" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=Tanvir-Azad-Mahir&theme=tokyonight" alt="GitHub streak" />
 
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Tanvir-Azad-Mahir&theme=tokyonight&column=4" alt="Trophies" />
-
 </div>
+
+**Top languages across my repos:** `JavaScript` · `Python` · `Jupyter Notebook` · `PHP` · `HTML/CSS` · `Java` · `C++`
 
 ---
 
@@ -178,8 +177,6 @@ Prototype that detects gas leaks, fire-risk temperature spikes, and unauthorized
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Tanvir-Azad-Mahir/Tanvir-Azad-Mahir/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-  <br/>
-  <sub>Set up the <a href="https://github.com/Platane/snk">snk</a> GitHub Action to generate this — instructions in the repo.</sub>
 </div>
 
 ---
