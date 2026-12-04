@@ -75,15 +75,34 @@ I'm a CSE undergraduate who builds at the messy intersection of **research and r
 
 ---
 
-## 📈 MY CONTRIBUTION GRAPH
+## 📈 CONTRIBUTION DASHBOARD — *stock-market style*
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/38bdf8/Tanvir-Azad-Mahir" width="100%" alt="Mahir's GitHub contribution chart" />
-
-<sub>🟩 Every square is a day I showed up and built something.</sub>
+<img src="./assets/stock-dashboard.svg" width="100%" alt="Contribution market dashboard — 511 contributions, 28 repos, trending up" />
 
 </div>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+**🔥 STREAK TRACKER**
+
+<img src="https://streak-stats.demolab.com?user=Tanvir-Azad-Mahir&theme=tokyonight&ring=38bdf8&fire=fb923c&currStreakLabel=38bdf8" width="100%" alt="GitHub streak" />
+
+</td>
+<td width="50%" align="center" valign="top">
+
+**🟩 CONTRIBUTION CHART**
+
+<img src="https://ghchart.rshah.org/38bdf8/Tanvir-Azad-Mahir" width="100%" alt="Mahir's GitHub contribution chart" />
+
+<sub>Every square is a day I showed up and built something.</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
