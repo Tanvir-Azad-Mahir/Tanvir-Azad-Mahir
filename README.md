@@ -87,7 +87,7 @@ I'm a CSE undergraduate who builds at the messy intersection of **research and r
 
 **🔥 STREAK TRACKER**
 
-<img src="https://streak-stats.demolab.com?user=Tanvir-Azad-Mahir&theme=tokyonight&ring=38bdf8&fire=fb923c&currStreakLabel=38bdf8" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Tanvir-Azad-Mahir&theme=default&ring=0969da&fire=fb923c&currStreakLabel=0969da&background=ffffff&border=e5e7eb" alt="GitHub streak" />
 
 </div>
 

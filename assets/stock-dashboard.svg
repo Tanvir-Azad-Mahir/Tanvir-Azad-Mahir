@@ -31,24 +31,20 @@
 
   <!-- KPI tiles -->
   <g font-size="12">
-    <rect x="28" y="74" width="195" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <rect x="28" y="74" width="270" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
     <text x="44" y="96" fill="#7d8590">TOTAL CONTRIBUTIONS</text>
     <text x="44" y="124" fill="#111827" font-size="24" font-weight="700">511</text>
     <text x="118" y="124" fill="#22c55e" font-size="13" font-weight="700">▲ all time</text>
 
-    <rect x="239" y="74" width="195" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
-    <text x="255" y="96" fill="#7d8590">PUBLIC REPOS</text>
-    <text x="255" y="124" fill="#111827" font-size="24" font-weight="700">28</text>
-    <text x="300" y="124" fill="#22c55e" font-size="13" font-weight="700">▲ growing</text>
+    <rect x="314" y="74" width="270" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="330" y="96" fill="#7d8590">PUBLIC REPOS</text>
+    <text x="330" y="124" fill="#111827" font-size="24" font-weight="700">28</text>
+    <text x="375" y="124" fill="#22c55e" font-size="13" font-weight="700">▲ growing</text>
 
-    <rect x="450" y="74" width="195" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
-    <text x="466" y="96" fill="#7d8590">LONGEST STREAK</text>
-    <text x="466" y="124" fill="#111827" font-size="24" font-weight="700">9 days</text>
-    <text x="550" y="124" fill="#fb923c" font-size="13" font-weight="700">🔥 Aug–Sep</text>
-
-    <rect x="661" y="74" width="211" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
-    <text x="677" y="96" fill="#7d8590">MOMENTUM · SEP–OCT</text>
-    <text x="677" y="124" fill="#a3e635" font-size="24" font-weight="700">🚀 Peak season</text>
+    <rect x="600" y="74" width="272" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="616" y="96" fill="#7d8590">LONGEST STREAK</text>
+    <text x="616" y="124" fill="#111827" font-size="24" font-weight="700">9 days</text>
+    <text x="700" y="124" fill="#fb923c" font-size="13" font-weight="700">🔥 Aug–Sep</text>
   </g>
 
   <!-- Chart grid -->
