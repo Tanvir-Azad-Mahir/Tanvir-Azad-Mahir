@@ -79,7 +79,7 @@ I'm a CSE undergraduate who builds at the messy intersection of **research and r
 
 <div align="center">
 
-<img src="./assets/stock-dashboard.svg" width="100%" alt="Contribution market dashboard — 511 contributions, 28 repos, trending up" />
+<img src="./assets/stock-dashboard-white.svg" width="100%" alt="Contribution market dashboard — 511 contributions, 28 repos, 9 day longest streak" />
 
 </div>
 

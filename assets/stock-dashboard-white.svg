@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/><stop offset="60%" stop-color="#22c55e"/><stop offset="100%" stop-color="#a3e635"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: draw 3.2s ease forwards; }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      .fade { opacity: 0; animation: fade 1s ease 2.4s forwards; }
+      @keyframes fade { to { opacity: 1; } }
+      .pulse { animation: pulse 1.6s ease-in-out infinite; transform-origin: 838px 92px; }
+      @keyframes pulse { 0%,100% { r: 6; opacity: 1; } 50% { r: 10; opacity: .55; } }
+    </style>
+  </defs>
+
+  <rect width="900" height="400" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="898" height="398" rx="15" fill="none" stroke="#d0d7de" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="28" y="38" fill="#111827" font-size="21" font-weight="700">📈 CONTRIBUTION MARKET</text>
+  <text x="28" y="60" fill="#7d8590" font-size="12">TANVIR-AZAD-MAHIR · ALL-TIME TREND · DASHBOARD</text>
+
+  <!-- KPI tiles -->
+  <g font-size="12">
+    <rect x="28" y="74" width="270" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="44" y="96" fill="#7d8590">TOTAL CONTRIBUTIONS</text>
+    <text x="44" y="124" fill="#111827" font-size="24" font-weight="700">511</text>
+    <text x="118" y="124" fill="#22c55e" font-size="13" font-weight="700">▲ all time</text>
+
+    <rect x="314" y="74" width="270" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="330" y="96" fill="#7d8590">PUBLIC REPOS</text>
+    <text x="330" y="124" fill="#111827" font-size="24" font-weight="700">28</text>
+    <text x="375" y="124" fill="#22c55e" font-size="13" font-weight="700">▲ growing</text>
+
+    <rect x="600" y="74" width="272" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="616" y="96" fill="#7d8590">LONGEST STREAK</text>
+    <text x="616" y="124" fill="#111827" font-size="24" font-weight="700">9 days</text>
+    <text x="700" y="124" fill="#fb923c" font-size="13" font-weight="700">🔥 Aug–Sep</text>
+  </g>
+
+  <!-- Chart grid -->
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="28" y1="180" x2="872" y2="180"/><line x1="28" y1="225" x2="872" y2="225"/>
+    <line x1="28" y1="270" x2="872" y2="270"/><line x1="28" y1="315" x2="872" y2="315"/>
+    <line x1="28" y1="360" x2="872" y2="360"/>
+  </g>
+  <line x1="28" y1="335" x2="872" y2="335" stroke="#38bdf8" stroke-width="1" stroke-dasharray="5 6" opacity="0.5"/>
+
+  <!-- Candlesticks -->
+  <g stroke-width="2">
+    <line x1="90" y1="318" x2="90" y2="338" stroke="#22c55e"/><rect x="82" y="322" width="16" height="12" fill="#22c55e"/>
+    <line x1="170" y1="310" x2="170" y2="334" stroke="#ef4444"/><rect x="162" y="314" width="16" height="14" fill="#ef4444"/>
+    <line x1="250" y1="298" x2="250" y2="326" stroke="#22c55e"/><rect x="242" y="304" width="16" height="16" fill="#22c55e"/>
+    <line x1="330" y1="282" x2="330" y2="312" stroke="#22c55e"/><rect x="322" y="288" width="16" height="18" fill="#22c55e"/>
+    <line x1="430" y1="238" x2="430" y2="276" stroke="#22c55e"/><rect x="422" y="246" width="16" height="22" fill="#22c55e"/>
+    <line x1="530" y1="200" x2="530" y2="240" stroke="#ef4444"/><rect x="522" y="208" width="16" height="22" fill="#ef4444"/>
+    <line x1="630" y1="168" x2="630" y2="212" stroke="#22c55e"/><rect x="622" y="176" width="16" height="26" fill="#22c55e"/>
+    <line x1="740" y1="128" x2="740" y2="176" stroke="#22c55e"/><rect x="732" y="138" width="16" height="28" fill="#22c55e"/>
+  </g>
+
+  <!-- Area + line -->
+  <path d="M28,332 L110,326 L190,330 L270,306 L350,292 L430,252 L510,262 L590,214 L670,188 L760,146 L838,92 L872,104 L872,360 L28,360 Z" fill="url(#area)"/>
+  <path class="draw" d="M28,332 L110,326 L190,330 L270,306 L350,292 L430,252 L510,262 L590,214 L670,188 L760,146 L838,92" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
+  <circle class="fade" cx="838" cy="92" r="6" fill="#a3e635"/>
+  <circle class="pulse" cx="838" cy="92" r="6" fill="none" stroke="#a3e635" stroke-width="2"/>
+
+  <!-- Axis labels -->
+  <g fill="#7d8590" font-size="12">
+    <text x="60" y="382">JAN</text><text x="180" y="382">MAR</text><text x="300" y="382">MAY</text>
+    <text x="420" y="382">JUL</text><text x="540" y="382">SEP</text><text x="660" y="382">OCT</text>
+    <text x="780" y="382">NOV</text><text x="838" y="382">DEC</text>
+  </g>
+</svg>
