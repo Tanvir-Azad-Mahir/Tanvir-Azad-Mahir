@@ -8,10 +8,6 @@
 
 <div align="center">
 
-<a href="https://github.com/Tanvir-Azad-Mahir">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=%E2%9A%A1+I+build+AI+that+works+in+the+real+world;%F0%9F%94%AE+Forecasting+a+nation's+electricity+demand;%F0%9F%93%84+Teaching+machines+to+read+prescriptions;%F0%9F%9A%80+Full-stack+products%2C+shipped+in+public" alt="What Mahir does" />
-</a>
-
 ### 🇧🇩 Dhaka, Bangladesh &nbsp;·&nbsp; 🎓 CSE @ United International University &nbsp;·&nbsp; 🟢 Open to internships & research
 
 <a href="https://tanvirazad.pages.dev/"><img src="https://img.shields.io/badge/🌐_PORTFOLIO-tanvirazad.pages.dev-0EA5E9?style=for-the-badge" alt="Portfolio" /></a>
