@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" font-family="Segoe UI, Arial, sans-serif">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#101a26"/>
+      <stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#f6f8fa"/>
     </linearGradient>
     <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02"/>
@@ -23,39 +23,36 @@
   </defs>
 
   <rect width="900" height="400" rx="16" fill="url(#bg)"/>
-  <rect x="1" y="1" width="898" height="398" rx="15" fill="none" stroke="#263241" stroke-width="2"/>
+  <rect x="1" y="1" width="898" height="398" rx="15" fill="none" stroke="#d0d7de" stroke-width="2"/>
 
   <!-- Header -->
-  <text x="28" y="38" fill="#f8fafc" font-size="21" font-weight="700">📈 CONTRIBUTION MARKET</text>
+  <text x="28" y="38" fill="#111827" font-size="21" font-weight="700">📈 CONTRIBUTION MARKET</text>
   <text x="28" y="60" fill="#7d8590" font-size="12">TANVIR-AZAD-MAHIR · ALL-TIME TREND · DASHBOARD</text>
-  <rect x="742" y="20" width="130" height="28" rx="14" fill="#052e16"/>
-  <circle cx="760" cy="34" r="5" fill="#22c55e"/>
-  <text x="772" y="39" fill="#4ade80" font-size="13" font-weight="700">▲ TRENDING UP</text>
 
   <!-- KPI tiles -->
   <g font-size="12">
-    <rect x="28" y="74" width="195" height="64" rx="10" fill="#161b22" stroke="#263241"/>
+    <rect x="28" y="74" width="195" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
     <text x="44" y="96" fill="#7d8590">TOTAL CONTRIBUTIONS</text>
-    <text x="44" y="124" fill="#f8fafc" font-size="24" font-weight="700">511</text>
+    <text x="44" y="124" fill="#111827" font-size="24" font-weight="700">511</text>
     <text x="118" y="124" fill="#22c55e" font-size="13" font-weight="700">▲ all time</text>
 
-    <rect x="239" y="74" width="195" height="64" rx="10" fill="#161b22" stroke="#263241"/>
+    <rect x="239" y="74" width="195" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
     <text x="255" y="96" fill="#7d8590">PUBLIC REPOS</text>
-    <text x="255" y="124" fill="#f8fafc" font-size="24" font-weight="700">28</text>
+    <text x="255" y="124" fill="#111827" font-size="24" font-weight="700">28</text>
     <text x="300" y="124" fill="#22c55e" font-size="13" font-weight="700">▲ growing</text>
 
-    <rect x="450" y="74" width="195" height="64" rx="10" fill="#161b22" stroke="#263241"/>
+    <rect x="450" y="74" width="195" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
     <text x="466" y="96" fill="#7d8590">LONGEST STREAK</text>
-    <text x="466" y="124" fill="#f8fafc" font-size="24" font-weight="700">9 days</text>
+    <text x="466" y="124" fill="#111827" font-size="24" font-weight="700">9 days</text>
     <text x="550" y="124" fill="#fb923c" font-size="13" font-weight="700">🔥 Aug–Sep</text>
 
-    <rect x="661" y="74" width="211" height="64" rx="10" fill="#161b22" stroke="#263241"/>
+    <rect x="661" y="74" width="211" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>
     <text x="677" y="96" fill="#7d8590">MOMENTUM · SEP–OCT</text>
     <text x="677" y="124" fill="#a3e635" font-size="24" font-weight="700">🚀 Peak season</text>
   </g>
 
   <!-- Chart grid -->
-  <g stroke="#21262d" stroke-width="1">
+  <g stroke="#e5e7eb" stroke-width="1">
     <line x1="28" y1="180" x2="872" y2="180"/><line x1="28" y1="225" x2="872" y2="225"/>
     <line x1="28" y1="270" x2="872" y2="270"/><line x1="28" y1="315" x2="872" y2="315"/>
     <line x1="28" y1="360" x2="872" y2="360"/>
@@ -79,10 +76,6 @@
   <path class="draw" d="M28,332 L110,326 L190,330 L270,306 L350,292 L430,252 L510,262 L590,214 L670,188 L760,146 L838,92" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
   <circle class="fade" cx="838" cy="92" r="6" fill="#a3e635"/>
   <circle class="pulse" cx="838" cy="92" r="6" fill="none" stroke="#a3e635" stroke-width="2"/>
-  <g class="fade">
-    <rect x="756" y="52" width="118" height="26" rx="6" fill="#a3e635"/>
-    <text x="815" y="70" text-anchor="middle" fill="#0d1117" font-size="13" font-weight="700">PEAK · OCT 📈</text>
-  </g>
 
   <!-- Axis labels -->
   <g fill="#7d8590" font-size="12">
