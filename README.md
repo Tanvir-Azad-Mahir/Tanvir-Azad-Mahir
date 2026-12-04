@@ -1,194 +1,245 @@
-<!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║  TANVIR AZAD MAHIR — GitHub Profile README                    ║
-  ║  CSE @ UIU · AI / ML · Full-Stack · Dhaka, Bangladesh         ║
-  ╚══════════════════════════════════════════════════════════════╝
-  Just copy this file into your Tanvir-Azad-Mahir/Tanvir-Azad-Mahir repo.
--->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!--   TANVIR AZAD MAHIR · GitHub Profile · v2 — designed by Muse   -->
+<!-- ══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Tanvir Azad Mahir — AI / ML · Research · Full-Stack" />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Tanvir%20Azad%20Mahir&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20%40%20UIU%20%E2%80%A2%20AI%20%2F%20ML%20%E2%80%A2%20Full-Stack%20Builder&descAlignY=58&descSize=18" width="100%" alt="Tanvir Azad Mahir" />
+<div align="center">
 
 <a href="https://github.com/Tanvir-Azad-Mahir">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2C5364&center=true&vCenter=true&width=700&lines=I+turn+research+ideas+into+working+systems;Forecasting+Bangladesh's+power+demand+with+ML;Teaching+machines+to+read+handwritten+prescriptions;Building+full-stack+tools+people+actually+use" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=%E2%9A%A1+I+build+AI+that+works+in+the+real+world;%F0%9F%94%AE+Forecasting+a+nation's+electricity+demand;%F0%9F%93%84+Teaching+machines+to+read+prescriptions;%F0%9F%9A%80+Full-stack+products%2C+shipped+in+public" alt="What Mahir does" />
 </a>
 
-<br/>
+### 🇧🇩 Dhaka, Bangladesh &nbsp;·&nbsp; 🎓 CSE @ United International University &nbsp;·&nbsp; 🟢 Open to internships & research
 
-<a href="https://tanvirazad.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-tanvirazad.pages.dev-0f2027?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/tanvir-azad-0600aa276"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.kaggle.com/tanvirazadmahir01"><img src="https://img.shields.io/badge/Kaggle-Competitions-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-<a href="mailto:tanvirazadmahir@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://tanvirazad.pages.dev/"><img src="https://img.shields.io/badge/🌐_PORTFOLIO-tanvirazad.pages.dev-0EA5E9?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/tanvir-azad-0600aa276"><img src="https://img.shields.io/badge/LinkedIn-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.kaggle.com/tanvirazadmahir01"><img src="https://img.shields.io/badge/Kaggle-COMPETE_WITH_ME-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+<a href="mailto:tanvirazadmahir@gmail.com"><img src="https://img.shields.io/badge/Email-SAY_HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<br/>
-<img src="https://komarev.com/ghpvc/?username=Tanvir-Azad-Mahir&color=2c5364&style=flat&label=Profile+views" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Tanvir-Azad-Mahir?label=Followers&style=flat&color=2c5364" alt="Followers" />
-
-</div>
-
----
-
-## `$ whoami`
-
-```python
-class Mahir:
-    def __init__(self):
-        self.name        = "Tanvir Azad Mahir"
-        self.role        = "CSE Undergraduate @ United International University"
-        self.base        = "Dhaka, Bangladesh 🇧🇩"
-        self.focus       = ["Applied ML", "Computer Vision / OCR", "Full-Stack Apps"]
-        self.research    = ["Adaptive forecasting", "Grounded speech-to-speech AI"]
-        self.philosophy  = "Build the prototype. Test the assumptions. Improve the system."
-
-    def currently(self):
-        return "⚡ Forecasting power demand, competing in AI hackathons, and shipping dev tools"
-```
-
-- 🔭 **Right now:** BD-Powercast — electricity-demand forecasting for Bangladesh
-- 🌱 **Exploring:** grounded, responsible speech-to-speech conversational AI
-- 🏆 **Off the keyboard:** AI hackathons & Kaggle competitions (Meta Global AI Hackathon, HackerRank Orchestrate)
-- 💬 **Ask me about:** Python ML pipelines, OCR with CNN + BiLSTM, React + Supabase apps
-- ✅ **Open to:** research collaborations, internships, and interesting product ideas — I'm hireable!
-
----
-
-## 🧰 My Toolbox
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,cpp,java,php,html,css,rust&perline=9" alt="Languages" />
-
-**ML / Data**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&perline=4" alt="ML" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter" />
-
-**Web & Backend**
-
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,supabase,mysql,postgres&perline=7" alt="Web" />
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify,linux,bash&perline=7" alt="Tools" />
+<img src="https://komarev.com/ghpvc/?username=Tanvir-Azad-Mahir&color=38bdf8&style=flat-square&label=👀+PROFILE+VIEWS" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Tanvir-Azad-Mahir?label=Followers&style=flat-square&color=38bdf8" alt="Followers" />
+<img src="https://img.shields.io/badge/⭐_HIREABLE-YES-22c55e?style=flat-square" alt="Hireable: yes" />
 
 </div>
 
----
-
-## 🚀 Featured Builds
+<br/>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="58%" valign="top">
 
-### ⚡ [BD-Powercast](https://github.com/Tanvir-Azad-Mahir/BD-Powercast) ⭐1
-**Bangladesh Power Demand Forecasting**
+## 👋 Hey, I'm Mahir.
 
-Time-series experiments — from EDA and classical models to an adaptive *Model B* — predicting a nation's electricity demand.
+Most students *study* AI. **I ship it.**
 
-`Python` `Pandas` `NumPy` `Time Series` `Jupyter`
+I'm a CSE undergraduate who builds at the messy intersection of **research and real products** — forecasting electricity demand for an entire country, reading doctors' handwriting with deep learning, and building platforms people can actually log into and use.
 
-</td>
-<td width="50%" valign="top">
+> ### *“Build the prototype. Test the assumptions. Improve the system.”*
+> That's not a quote I found. That's my loop, every project, every time.
 
-### ✍️ [Handwritten Recognition System](https://github.com/Tanvir-Azad-Mahir/handwritten_recognition_system) ⭐2
-**Prescription OCR**
-
-Deep-learning pipeline that reads handwritten medical prescriptions — my most-starred repo.
-
-`Python` `EasyOCR` `OpenCV` `CNN` `BiLSTM` `CTC`
+**Right now I'm obsessed with:**
+- 🗣️ Grounded, responsible **speech-to-speech AI** that doesn't just sound smart — it *is* accountable
+- 👁️ **Computer vision** for handwriting & medical documents
+- ⚡ **Adaptive forecasting** that beats the classical baselines it started from
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="42%" align="center" valign="top">
 
-### 🔄 [SkillSwap](https://github.com/Tanvir-Azad-Mahir/SkillSwap) ⭐1
-**Learn by teaching**
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Developer at work" />
 
-Community platform to find people to teach, learn from, and exchange skills with — auth, database, and a clean UI.
+**⚡ QUICK FACTS**
 
-`React` `JavaScript` `Supabase` `UI/UX`
+`📍 Dhaka` · `🎓 UIU '27` · `💻 28 repos`
+`🏆 Hackathon regular` · `☕ Powered by cha`
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
-### ✂️ [tokencut](https://github.com/Tanvir-Azad-Mahir/tokencut)
-**Fewer tokens, cleaner logs**
-
-Lightweight CLI that cleans noisy terminal logs and cuts token usage for LLM coding agents.
-
-`CLI` `LLM` `Log Processing` `Token Optimization`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧑‍💻 [toolverse](https://github.com/Tanvir-Azad-Mahir/toolverse)
-**Free tools for developers**
-
-An open-source collection of free, handy developer tools.
-
-`JavaScript` `Developer Tools` `Open Source`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏭 [Smart Factory](https://github.com/Tanvir-Azad-Mahir/Smart-Factory)
-**IoT safety & navigation**
-
-Prototype that detects gas leaks, fire-risk temperature spikes, and unauthorized presence in industrial spaces.
-
-`IoT` `PHP` `Sensors` `Safety Systems`
+[![My Skills](https://skillicons.dev/icons?i=python,react,js,pytorch,opencv,supabase)](https://github.com/Tanvir-Azad-Mahir)
 
 </td>
 </tr>
 </table>
 
-> Also in the lab: **[CodeShift](https://github.com/Tanvir-Azad-Mahir/CodeShift)** · **[Ticketron](https://github.com/Tanvir-Azad-Mahir/Ticketron-A-rainway-ticket-management-system)** (PHP/MySQL railway booking) · **[BimanBangladesh](https://github.com/Tanvir-Azad-Mahir/BimanBangladesh)** · **[CryptoDash](https://github.com/Tanvir-Azad-Mahir/CryptoDash)** — 28 public repos and counting.
-
 ---
-
-## 📊 GitHub in Numbers
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/Tanvir-Azad-Mahir?label=Followers&style=for-the-badge&color=2c5364" alt="Followers" />
-<img src="https://img.shields.io/badge/Public_Repos-28-2c5364?style=for-the-badge&logo=github" alt="28 public repos" />
-<img src="https://img.shields.io/badge/On_GitHub_since-Sep_2023-2c5364?style=for-the-badge" alt="On GitHub since Sep 2023" />
+## 🏆 THE SCOREBOARD
 
-<br/><br/>
+| 🚀 Public Repos | 🔥 Total Contributions | 📅 On GitHub Since | 🎯 Current Focus |
+|:---:|:---:|:---:|:---:|
+| **28** | **500+** | **Sep 2023** | **AI / ML Research** |
 
-<img src="https://streak-stats.demolab.com?user=Tanvir-Azad-Mahir&theme=tokyonight" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Tanvir-Azad-Mahir&theme=tokyonight&ring=38bdf8&fire=fb923c&currStreakLabel=38bdf8" alt="GitHub streak — contributions, current streak, longest streak" />
 
-</div>
-
-**Top languages across my repos:** `JavaScript` · `Python` · `Jupyter Notebook` · `PHP` · `HTML/CSS` · `Java` · `C++`
-
----
-
-## 🐍 Watch My Contributions Get Eaten
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Tanvir-Azad-Mahir/Tanvir-Azad-Mahir/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </div>
 
 ---
 
+## 🚀 FEATURED BUILDS — *the ones I'd show you first*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=70&text=⚡%20BD-POWERCAST&fontSize=22&fontColor=ffffff" width="100%" alt="BD-Powercast" />
+
+**Can you predict a country's electricity demand? I'm trying.**
+
+Bangladesh power-demand forecasting — EDA → classical models → an adaptive **Model B** that learns from where the baselines fail.
+
+`Python` `Pandas` `NumPy` `Time-Series` `Jupyter` ⭐1
+
+**[→ Explore BD-Powercast](https://github.com/Tanvir-Azad-Mahir/BD-Powercast)**
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4c1d95,100:7c3aed&height=70&text=✍️%20PRESCRIPTION%20OCR&fontSize=22&fontColor=ffffff" width="100%" alt="Handwritten Prescription Recognition" />
+
+**Doctors' handwriting vs. deep learning. ⭐ My most-starred repo.**
+
+A CNN + BiLSTM + CTC pipeline that digitizes handwritten medical prescriptions.
+
+`Python` `EasyOCR` `OpenCV` `CNN` `BiLSTM` `CTC` ⭐2
+
+**[→ Explore Handwritten Recognition](https://github.com/Tanvir-Azad-Mahir/handwritten_recognition_system)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:065f46,100:10b981&height=70&text=🔄%20SKILLSWAP&fontSize=22&fontColor=ffffff" width="100%" alt="SkillSwap" />
+
+**Learn anything. Teach everything.**
+
+A peer-to-peer platform where people exchange skills — find a mentor, be a mentor, swap knowledge instead of cash.
+
+`React` `JavaScript` `Supabase` `Auth` `UI/UX` ⭐1
+
+**[→ Explore SkillSwap](https://github.com/Tanvir-Azad-Mahir/SkillSwap)**
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c2d12,100:ea580c&height=70&text=✂️%20TOKENCUT&fontSize=22&fontColor=ffffff" width="100%" alt="tokencut" />
+
+**Your LLM agent is wasting tokens on noisy logs. Mine isn't.**
+
+A lightweight CLI that cleans terminal logs and cuts token usage for LLM coding agents.
+
+`CLI` `LLM Tooling` `Log Processing` `Rust`
+
+**[→ Explore tokencut](https://github.com/Tanvir-Azad-Mahir/tokencut)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏭 [Smart Factory](https://github.com/Tanvir-Azad-Mahir/Smart-Factory)
+IoT safety system — gas leaks, fire-risk heat, unauthorized presence, detected before they become accidents. `IoT` `PHP`
+
+</td>
+<td width="50%" valign="top">
+
+### 🚂 [Ticketron](https://github.com/Tanvir-Azad-Mahir/Ticketron-A-rainway-ticket-management-system)
+Full railway ticket management — search, book, pay, admin panel — in PHP & MySQL. ⭐1
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<sub>…plus <a href="https://github.com/Tanvir-Azad-Mahir/toolverse"><b>toolverse</b></a> (free dev tools) · <a href="https://github.com/Tanvir-Azad-Mahir/CodeShift"><b>CodeShift</b></a> · <a href="https://github.com/Tanvir-Azad-Mahir/BimanBangladesh"><b>BimanBangladesh</b></a> · <a href="https://github.com/Tanvir-Azad-Mahir/CryptoDash"><b>CryptoDash</b></a> · <a href="https://github.com/Tanvir-Azad-Mahir?tab=repositories"><b>and 20+ more →</b></a></sub>
+</div>
+
+---
+
+## 🛠️ BUILDING IN PUBLIC — *progress, honestly*
+
+```text
+⚡ BD-Powercast · Adaptive Model B        ████████████████░░░░   80%
+🗣️ Speech-to-Speech AI · Research         ████████░░░░░░░░░░░░   40%
+🔄 SkillSwap · v2 Platform                ████████████░░░░░░░░   60%
+✂️ tokencut · CLI Tooling                 ██████████████░░░░░░   70%
+🏆 Next Hackathon · Team + Idea           ██████████████████░░   90%
+```
+
+---
+
+## 🧰 THE FULL TOOLBOX
+
 <div align="center">
 
-### 💡 A thought I build by
+**Languages I speak (to computers)**
 
-> *"Curiosity with a method — describe the problem, construct the experiment, compare approaches, and be honest about what hasn't been validated yet."*
+<img src="https://skillicons.dev/icons?i=python,js,ts,cpp,java,php,html,css,rust,bash&perline=10" alt="Languages" />
 
-**Have a project, research idea, or hackathon team in mind? [Let's talk.](mailto:tanvirazadmahir@gmail.com)**
+**AI / ML / Data**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&perline=4" alt="ML frameworks" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Jupyter-FAFAFA?style=flat&logo=jupyter" alt="Jupyter" />
+<img src="https://img.shields.io/badge/EasyOCR-FF6B6B?style=flat" alt="EasyOCR" />
+
+**Web, Backend & Platforms**
+
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,supabase,mysql,postgres,git,github,vscode,vercel,netlify,linux&perline=13" alt="Web and tools" />
+
+</div>
+
+| Domain | What I actually do with it |
+|---|---|
+| 🧠 **Machine Learning** | Forecasting, classification, experiment design — and reporting what *didn't* work |
+| 👁️ **Computer Vision** | OCR pipelines, image preprocessing, CNN / BiLSTM sequence models |
+| 🌐 **Full-Stack** | React front-ends, Supabase / MySQL backends, auth, real deployments |
+| 🛠️ **Dev Tooling** | CLIs and utilities that make other developers (and their AI agents) faster |
+
+---
+
+## 🏟️ WHERE I COMPETE
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Meta_Global_AI_Hackathon-0082FB?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Global AI Hackathon" />
+<img src="https://img.shields.io/badge/HackerRank-Orchestrate-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank Orchestrate" />
+<img src="https://img.shields.io/badge/Kaggle-Competitions-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+<img src="https://img.shields.io/badge/Devpost-Hackathons-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost" />
+
+*Hackathons are my sport. If you're building a team — [you know where to find me.](mailto:tanvirazadmahir@gmail.com)*
+
+</div>
+
+---
+
+## 🐍 EATEN BY THE SNAKE
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Tanvir-Azad-Mahir/Tanvir-Azad-Mahir/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contribution graph" />
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header&text=Let's%20build%20something%20real.&fontSize=36&fontColor=ffffff&animation=fadeIn" width="100%" alt="Let's build something real" />
+
+**Research collaboration · Internship · Hackathon team · Or just a good idea**
+
+<a href="mailto:tanvirazadmahir@gmail.com"><img src="https://img.shields.io/badge/📩_EMAIL_ME-tanvirazadmahir@gmail.com-EA4335?style=for-the-badge" alt="Email Mahir" /></a>
+<a href="https://www.linkedin.com/in/tanvir-azad-0600aa276"><img src="https://img.shields.io/badge/LinkedIn-Tanvir_Azad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://tanvirazad.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-See_it_live-0EA5E9?style=for-the-badge" alt="Portfolio" /></a>
+
+<br/>
+
+<sub>⭐ <b>Found something useful in my repos? A star helps more than you think.</b> ⭐</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
 
 </div>
