@@ -75,6 +75,22 @@ I'm a CSE undergraduate who builds at the messy intersection of **research and r
 
 ---
 
+## 📈 MY CONTRIBUTION GRAPH
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanvir-Azad-Mahir&bg_color=0d1117&color=38bdf8&line=38bdf8&point=f8fafc&area=true&hide_border=true&title_color=f8fafc" width="100%" alt="Mahir's contribution activity graph" />
+
+<br/>
+
+<img src="https://ghchart.rshah.org/38bdf8/Tanvir-Azad-Mahir" width="100%" alt="Mahir's GitHub contribution chart" />
+
+<sub>🟩 Every square is a day I showed up and built something.</sub>
+
+</div>
+
+---
+
 ## 🚀 FEATURED BUILDS — *the ones I'd show you first*
 
 <table>
